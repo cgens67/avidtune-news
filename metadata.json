@@ -1,12 +1,23 @@
 [
     {
+        "id": "1-8-0-coming-this-week.md",
+        "Title": "1.8.0 coming this week",
+        "Description": "Version 1.8.0 releases this week with bug fixes and performance updates.",
+        "ImageURL": [
+            "https://c.tenor.com/mTYw14p_uigAAAAC/tenor.gif"
+        ],
+        "Important": false,
+        "Author": "cgens67",
+        "Date": 1787200000
+    },
+    {
         "id": "addressing-the-wait-for-v1.4.0.md",
         "Title": "Addressing the wait for v1.4.0",
         "Description": "An update regarding the development progress and the extended timeline for version 1.4.0.",
         "ImageURL": [
             "https://c.tenor.com/tw_Olc7GnHsAAAAC/tenor.gif"
         ],
-        "Important": true,
+        "Important": false,
         "Author": "cgens67",
         "Date": 1784444760
     },
